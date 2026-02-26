@@ -1,0 +1,48 @@
+{
+  "name": "use-low-data-mode",
+  "version": "1.0.1",
+  "description": "React hook that detects Data Saver / Low Data Mode and lets you swap to low-data alternatives",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "react",
+    "hook",
+    "data-saver",
+    "low-data",
+    "save-data",
+    "network",
+    "reduced-data",
+    "performance"
+  ],
+  "author": "Archit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/use-prefers-reduced-data"
+  }
+}

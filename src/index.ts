@@ -1,0 +1,1 @@
+export { usePrefersReducedData } from './usePrefersReducedData';
